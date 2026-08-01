@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f64b2a"><title>GoDrop — Send files across your network</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+  <header><a href="/" class="brand"><b>GO</b>DROP</a><div class="connection"><i></i> LOCAL TRANSFER ACTIVE</div></header>
+  <main>
+    <section class="hero"><p class="eyebrow">FAST / PRIVATE / NO CLOUD</p><h1>Move files.<br><em>Not your data.</em></h1><p class="sub">Drop a file here and share the secure link with any device on your network. No accounts. No third-party storage.</p></section>
+    <section class="drop-zone" id="dropZone">
+      <input id="fileInput" type="file" hidden>
+      <div class="drop-icon"><span>↓</span></div><h2>Drop your file anywhere here</h2><p>or <button id="browse">browse your device</button></p><small>Maximum size is configured by the server · default 100 MB</small>
+    </section>
+    <section class="upload-options" id="options">
+      <div class="selected"><div><span id="fileType">FILE</span><strong id="fileName">—</strong></div><b id="fileSize">—</b></div>
+      <div class="controls"><label>EXPIRES AFTER<select id="expiry"><option value="1">1 hour</option><option value="24" selected>24 hours</option><option value="168">7 days</option></select></label><label class="switch-row"><span><b>ONE-TIME DOWNLOAD</b><small>Delete after first download</small></span><input id="oneTime" type="checkbox"></label></div>
+      <div class="progress"><i id="progressBar"></i></div><button class="send" id="send">Create secure link →</button><p class="error" id="error"></p>
+    </section>
+    <section class="success" id="success"><p class="eyebrow">READY TO SHARE</p><h2>Your file is on the air.</h2><div class="share-link"><input id="shareURL" readonly><button id="copy">Copy link</button></div><div class="success-meta"><span id="successExpiry"></span><span id="successMode"></span></div><button class="again" id="again">Send another file</button></section>
+    <section class="files"><div class="section-head"><div><p class="eyebrow">THIS DEVICE</p><h2>Active drops</h2></div><button id="refresh">↻ Refresh</button></div><div id="fileList" class="file-list"></div><div id="empty" class="empty">No active drops. Files you share will appear here.</div></section>
+    <section class="principles"><article><b>01</b><h3>Stays local</h3><p>Files are stored only on the device running GoDrop.</p></article><article><b>02</b><h3>Hard to guess</h3><p>Every download uses a cryptographically random 256-bit link.</p></article><article><b>03</b><h3>Cleans itself</h3><p>Expired and one-time files are deleted automatically.</p></article></section>
+  </main>
+  <footer><span>GODROP / OPEN SOURCE</span><span>POWERED BY GO</span></footer><div class="toast" id="toast"></div><script src="/app.js"></script>
+</body></html>

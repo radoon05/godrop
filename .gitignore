@@ -1,0 +1,5 @@
+data/
+godrop
+godrop.exe
+*.log
+.env
